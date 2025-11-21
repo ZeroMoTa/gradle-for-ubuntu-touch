@@ -1,0 +1,15 @@
+{
+    "name": "gradle.jin",
+    "description": "Gradle",
+    "architecture": "@CLICK_ARCH@",
+    "title": "Gradle",
+    "hooks": {
+        "gradle": {
+            "apparmor": "gradle.apparmor",
+            "desktop":  "gradle.desktop"
+        }
+    },
+    "version": "9.2.1",
+    "maintainer": "jin <399174390@qq.com>",
+    "framework" : "@CLICK_FRAMEWORK@"
+}

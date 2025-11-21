@@ -1,0 +1,2 @@
+#!/bin/bash
+/opt/click.ubuntu.com/gradle.jin/current/lib/aarch64-linux-gnu/gradle/bin/gradle $@

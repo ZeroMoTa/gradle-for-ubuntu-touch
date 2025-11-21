@@ -1,0 +1,9 @@
+clickable_minimum_required: 8.0.0
+builder: cmake
+kill: gradle
+
+install_bin:
+  - $ROOT/wrappers/*
+
+install_lib:
+  - $ROOT/gradle-9.2.1/*
